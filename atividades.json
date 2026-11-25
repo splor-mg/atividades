@@ -6830,6 +6830,23 @@
         },
         {
             "repo": "splor-mg/classificador-receita",
+            "issue": 90,
+            "title": "(normalize) Acrescentar normalização em caixa de título a partir de CSV",
+            "pull_request": false,
+            "created_at": "24/11/2026",
+            "created_at_year": 2026,
+            "created_at_month": 11,
+            "updated_at": "20261124T165357",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "carloshob",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/classificador-receita",
             "issue": 89,
             "title": "(vigencia) - Refinar a apresentação da faixa de filtros de vigência",
             "pull_request": false,
@@ -18793,6 +18810,24 @@
             "closed_at_month": null,
             "assignee": null,
             "labels": null
+        },
+        {
+            "repo": "splor-mg/datamart",
+            "issue": 32,
+            "title": "Registro das atividades realizadas no Datamart SPLOR até 24/11/2026",
+            "pull_request": false,
+            "created_at": "24/11/2026",
+            "created_at_year": 2026,
+            "created_at_month": 11,
+            "updated_at": "20261124T141402",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "labanca",
+            "labels": [
+                "documentation",
+                "new-feature"
+            ]
         },
         {
             "repo": "splor-mg/datamart",
@@ -36241,7 +36276,7 @@
             "created_at": "12/11/2026",
             "created_at_year": 2026,
             "created_at_month": 11,
-            "updated_at": "20261113T123355",
+            "updated_at": "20261124T175908",
             "closed_at": null,
             "closed_at_year": null,
             "closed_at_month": null,
