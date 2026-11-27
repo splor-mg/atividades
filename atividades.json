@@ -6830,6 +6830,23 @@
         },
         {
             "repo": "splor-mg/classificador-receita",
+            "issue": 91,
+            "title": "(transform) Formar o arquivo do item pela máscara da classificação",
+            "pull_request": false,
+            "created_at": "26/11/2026",
+            "created_at_year": 2026,
+            "created_at_month": 11,
+            "updated_at": "20261126T170728",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": null,
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/classificador-receita",
             "issue": 90,
             "title": "(normalize) Acrescentar normalização em caixa de título a partir de CSV",
             "pull_request": false,
@@ -12098,6 +12115,23 @@
             "closed_at_month": null,
             "assignee": "gabrielbdornas",
             "labels": null
+        },
+        {
+            "repo": "splor-mg/dados-orcamentarios",
+            "issue": 103,
+            "title": "ETL workflow failed on 2026-11-26T14:33:20",
+            "pull_request": false,
+            "created_at": "26/11/2026",
+            "created_at_year": 2026,
+            "created_at_month": 11,
+            "updated_at": "20261126T145754",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": null,
+            "labels": [
+                "bug"
+            ]
         },
         {
             "repo": "splor-mg/dados-orcamentarios",
@@ -39934,6 +39968,23 @@
             "closed_at_month": 1,
             "assignee": null,
             "labels": null
+        },
+        {
+            "repo": "splor-mg/zendt",
+            "issue": 7,
+            "title": "Handle DateTime Columns",
+            "pull_request": false,
+            "created_at": "26/11/2026",
+            "created_at_year": 2026,
+            "created_at_month": 11,
+            "updated_at": "20261126T123752",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "new-feature"
+            ]
         },
         {
             "repo": "splor-mg/zendt",
