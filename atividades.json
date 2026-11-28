@@ -6836,11 +6836,11 @@
             "created_at": "26/11/2026",
             "created_at_year": 2026,
             "created_at_month": 11,
-            "updated_at": "20261126T170728",
+            "updated_at": "20261127T194718",
             "closed_at": null,
             "closed_at_year": null,
             "closed_at_month": null,
-            "assignee": null,
+            "assignee": "carloshob",
             "labels": [
                 "new-feature"
             ]
@@ -40011,7 +40011,7 @@
             "created_at": "17/11/2026",
             "created_at_year": 2026,
             "created_at_month": 11,
-            "updated_at": "20261117T145656",
+            "updated_at": "20261127T134557",
             "closed_at": null,
             "closed_at_year": null,
             "closed_at_month": null,
