@@ -12118,6 +12118,106 @@
         },
         {
             "repo": "splor-mg/dados-orcamentarios",
+            "issue": 111,
+            "title": "Testar script utilizando sessao logada localmente para automatizar extração via servidores em nuvem",
+            "pull_request": false,
+            "created_at": "03/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261203T185731",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "mariaefod",
+            "labels": null
+        },
+        {
+            "repo": "splor-mg/dados-orcamentarios",
+            "issue": 110,
+            "title": "109 dados apoio loa",
+            "pull_request": true,
+            "created_at": "03/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261203T174925",
+            "closed_at": "03/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "mariaefod",
+            "labels": [
+                "chore"
+            ]
+        },
+        {
+            "repo": "splor-mg/dados-orcamentarios",
+            "issue": 109,
+            "title": "Migrar dados-volumes-loa",
+            "pull_request": false,
+            "created_at": "03/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261203T174925",
+            "closed_at": "03/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "mariaefod",
+            "labels": [
+                "chore"
+            ]
+        },
+        {
+            "repo": "splor-mg/dados-orcamentarios",
+            "issue": 108,
+            "title": "ETL workflow failed on 2026-12-03T12:39:32",
+            "pull_request": false,
+            "created_at": "03/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261203T161948",
+            "closed_at": "03/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": null,
+            "labels": [
+                "bug"
+            ]
+        },
+        {
+            "repo": "splor-mg/dados-orcamentarios",
+            "issue": 107,
+            "title": "ETL workflow failed on 2026-12-03T10:22:06",
+            "pull_request": false,
+            "created_at": "03/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261203T161945",
+            "closed_at": "03/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": null,
+            "labels": [
+                "bug"
+            ]
+        },
+        {
+            "repo": "splor-mg/dados-orcamentarios",
+            "issue": 106,
+            "title": "ETL workflow failed on 2026-12-03T04:23:22",
+            "pull_request": false,
+            "created_at": "03/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261203T161943",
+            "closed_at": "03/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": null,
+            "labels": [
+                "bug"
+            ]
+        },
+        {
+            "repo": "splor-mg/dados-orcamentarios",
             "issue": 105,
             "title": "100 ppo dlmg",
             "pull_request": true,
@@ -12159,10 +12259,10 @@
             "created_at": "26/11/2026",
             "created_at_year": 2026,
             "created_at_month": 11,
-            "updated_at": "20261126T145754",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261203T161941",
+            "closed_at": "03/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": null,
             "labels": [
                 "bug"
@@ -13106,7 +13206,7 @@
             "created_at": "14/04/2026",
             "created_at_year": 2026,
             "created_at_month": 4,
-            "updated_at": "20260414T152119",
+            "updated_at": "20261203T162350",
             "closed_at": null,
             "closed_at_year": null,
             "closed_at_month": null,
@@ -19649,6 +19749,40 @@
             "closed_at_month": 8,
             "assignee": null,
             "labels": null
+        },
+        {
+            "repo": "splor-mg/dpetl",
+            "issue": 128,
+            "title": "127 sharepoint extract",
+            "pull_request": true,
+            "created_at": "03/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261203T161427",
+            "closed_at": "03/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "mariaefod",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/dpetl",
+            "issue": 127,
+            "title": "Add `sharepoint` mode to extract command",
+            "pull_request": false,
+            "created_at": "03/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261203T161427",
+            "closed_at": "03/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "mariaefod",
+            "labels": [
+                "new-feature"
+            ]
         },
         {
             "repo": "splor-mg/dpetl",
@@ -26782,6 +26916,23 @@
             "closed_at_month": null,
             "assignee": null,
             "labels": null
+        },
+        {
+            "repo": "splor-mg/loa-mg",
+            "issue": 3,
+            "title": "Mapear público alvo",
+            "pull_request": false,
+            "created_at": "03/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261203T195451",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "LorenadeCastro",
+            "labels": [
+                "documentation"
+            ]
         },
         {
             "repo": "splor-mg/loa-mg",
@@ -40627,10 +40778,10 @@
             "created_at": "02/12/2026",
             "created_at_year": 2026,
             "created_at_month": 12,
-            "updated_at": "20261202T192035",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261203T135433",
+            "closed_at": "03/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": null,
             "labels": null
         },
@@ -40642,10 +40793,10 @@
             "created_at": "02/12/2026",
             "created_at_year": 2026,
             "created_at_month": 12,
-            "updated_at": "20261202T170544",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261203T135425",
+            "closed_at": "03/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": null,
             "labels": null
         },
@@ -40657,10 +40808,10 @@
             "created_at": "02/12/2026",
             "created_at_year": 2026,
             "created_at_month": 12,
-            "updated_at": "20261202T135529",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261203T135417",
+            "closed_at": "03/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "Laura-Dilly",
             "labels": [
                 "new-feature"
@@ -40674,10 +40825,10 @@
             "created_at": "30/11/2026",
             "created_at_year": 2026,
             "created_at_month": 11,
-            "updated_at": "20261130T114727",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261203T135343",
+            "closed_at": "03/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "Laura-Dilly",
             "labels": [
                 "chore",
@@ -40692,10 +40843,10 @@
             "created_at": "26/11/2026",
             "created_at_year": 2026,
             "created_at_month": 11,
-            "updated_at": "20261126T123752",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261203T135331",
+            "closed_at": "03/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "Laura-Dilly",
             "labels": [
                 "new-feature"
@@ -40726,7 +40877,7 @@
             "created_at": "17/11/2026",
             "created_at_year": 2026,
             "created_at_month": 11,
-            "updated_at": "20261130T182214",
+            "updated_at": "20261203T124312",
             "closed_at": null,
             "closed_at_year": null,
             "closed_at_month": null,
