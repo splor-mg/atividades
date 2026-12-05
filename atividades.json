@@ -6830,6 +6830,23 @@
         },
         {
             "repo": "splor-mg/classificador-receita",
+            "issue": 92,
+            "title": "[04/12/2026] Reunião 10 - Início Migração do Classificador",
+            "pull_request": false,
+            "created_at": "04/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261204T170231",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "carloshob",
+            "labels": [
+                "meeting"
+            ]
+        },
+        {
+            "repo": "splor-mg/classificador-receita",
             "issue": 91,
             "title": "(transform) Formar o arquivo do item pela máscara da classificação",
             "pull_request": false,
@@ -7159,7 +7176,7 @@
             "created_at": "27/05/2026",
             "created_at_year": 2026,
             "created_at_month": 5,
-            "updated_at": "20260930T171320",
+            "updated_at": "20261204T170204",
             "closed_at": null,
             "closed_at_year": null,
             "closed_at_month": null,
@@ -12115,6 +12132,40 @@
             "closed_at_month": null,
             "assignee": "gabrielbdornas",
             "labels": null
+        },
+        {
+            "repo": "splor-mg/dados-orcamentarios",
+            "issue": 113,
+            "title": "112 reorganizar",
+            "pull_request": true,
+            "created_at": "04/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261204T150916",
+            "closed_at": "04/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "mariaefod",
+            "labels": [
+                "chore"
+            ]
+        },
+        {
+            "repo": "splor-mg/dados-orcamentarios",
+            "issue": 112,
+            "title": "Reorganizar schemas, scripts e workflows",
+            "pull_request": false,
+            "created_at": "04/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261204T150916",
+            "closed_at": "04/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "mariaefod",
+            "labels": [
+                "chore"
+            ]
         },
         {
             "repo": "splor-mg/dados-orcamentarios",
