@@ -6830,16 +6830,50 @@
         },
         {
             "repo": "splor-mg/classificador-receita",
+            "issue": 94,
+            "title": "(admin) Exportar itens selecionados para .xlsx no lugar da remoção em massa",
+            "pull_request": false,
+            "created_at": "09/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261210T144030",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "carloshob",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/classificador-receita",
+            "issue": 93,
+            "title": "[10/12/2026] Reunião 13 - Migração do Classificador - Parte 2",
+            "pull_request": false,
+            "created_at": "09/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261210T143054",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "carloshob",
+            "labels": [
+                "meeting"
+            ]
+        },
+        {
+            "repo": "splor-mg/classificador-receita",
             "issue": 92,
-            "title": "[04/12/2026] Reunião 10 - Início Migração do Classificador",
+            "title": "[04/12/2026] Reunião 12 - Início Migração do Classificador",
             "pull_request": false,
             "created_at": "04/12/2026",
             "created_at_year": 2026,
             "created_at_month": 12,
-            "updated_at": "20261204T170231",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261210T141145",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "carloshob",
             "labels": [
                 "meeting"
@@ -6853,10 +6887,10 @@
             "created_at": "26/11/2026",
             "created_at_year": 2026,
             "created_at_month": 11,
-            "updated_at": "20261202T141752",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261210T143951",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "carloshob",
             "labels": [
                 "new-feature"
@@ -6870,10 +6904,10 @@
             "created_at": "24/11/2026",
             "created_at_year": 2026,
             "created_at_month": 11,
-            "updated_at": "20261124T165357",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261210T143846",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "carloshob",
             "labels": [
                 "new-feature"
@@ -6972,10 +7006,10 @@
             "created_at": "30/09/2026",
             "created_at_year": 2026,
             "created_at_month": 9,
-            "updated_at": "20261001T104610",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261210T143746",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "carloshob",
             "labels": [
                 "new-feature"
@@ -6989,10 +7023,10 @@
             "created_at": "30/09/2026",
             "created_at_year": 2026,
             "created_at_month": 9,
-            "updated_at": "20261009T142022",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261210T143634",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "carloshob",
             "labels": [
                 "new-feature"
@@ -7006,10 +7040,10 @@
             "created_at": "30/09/2026",
             "created_at_year": 2026,
             "created_at_month": 9,
-            "updated_at": "20260930T181159",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261210T143544",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "carloshob",
             "labels": [
                 "new-feature"
@@ -7023,10 +7057,10 @@
             "created_at": "30/09/2026",
             "created_at_year": 2026,
             "created_at_month": 9,
-            "updated_at": "20260930T181119",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261210T143506",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "carloshob",
             "labels": [
                 "new-feature"
@@ -7040,10 +7074,10 @@
             "created_at": "30/09/2026",
             "created_at_year": 2026,
             "created_at_month": 9,
-            "updated_at": "20260930T171334",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261210T143421",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "carloshob",
             "labels": [
                 "new-feature"
@@ -7057,10 +7091,10 @@
             "created_at": "30/09/2026",
             "created_at_year": 2026,
             "created_at_month": 9,
-            "updated_at": "20260930T181122",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261210T143341",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "carloshob",
             "labels": [
                 "new-feature"
@@ -7074,10 +7108,10 @@
             "created_at": "30/09/2026",
             "created_at_year": 2026,
             "created_at_month": 9,
-            "updated_at": "20260930T181130",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261210T143256",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "carloshob",
             "labels": [
                 "new-feature"
@@ -7142,7 +7176,7 @@
             "created_at": "08/06/2026",
             "created_at_year": 2026,
             "created_at_month": 6,
-            "updated_at": "20260701T022028",
+            "updated_at": "20261210T135557",
             "closed_at": "01/07/2026",
             "closed_at_year": 2026,
             "closed_at_month": 7,
@@ -7176,10 +7210,10 @@
             "created_at": "27/05/2026",
             "created_at_year": 2026,
             "created_at_month": 5,
-            "updated_at": "20261204T170204",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261210T135645",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "carloshob",
             "labels": [
                 "meeting"
@@ -16965,6 +16999,23 @@
         },
         {
             "repo": "splor-mg/dados-totais-armazem-siafi",
+            "issue": 123,
+            "title": "Falha na execução do workflow em 2026-12-10T00:25:19Z",
+            "pull_request": false,
+            "created_at": "10/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261210T002520",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": null,
+            "labels": [
+                "bug"
+            ]
+        },
+        {
+            "repo": "splor-mg/dados-totais-armazem-siafi",
             "issue": 122,
             "title": "Falha na execução do workflow em 2026-12-02T13:08:51Z",
             "pull_request": false,
@@ -19800,6 +19851,57 @@
             "closed_at_month": 8,
             "assignee": null,
             "labels": null
+        },
+        {
+            "repo": "splor-mg/dpetl",
+            "issue": 131,
+            "title": "129 refactor",
+            "pull_request": true,
+            "created_at": "10/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261210T112756",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "mariaefod",
+            "labels": [
+                "chore"
+            ]
+        },
+        {
+            "repo": "splor-mg/dpetl",
+            "issue": 130,
+            "title": "Falha na execução do workflow Tests em 2026-12-10T11:21:20Z",
+            "pull_request": false,
+            "created_at": "10/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261210T112121",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": null,
+            "labels": [
+                "bug"
+            ]
+        },
+        {
+            "repo": "splor-mg/dpetl",
+            "issue": 129,
+            "title": "Refactor transform steps, reorganize optional dependencies and restructure tests",
+            "pull_request": false,
+            "created_at": "10/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261210T112755",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "mariaefod",
+            "labels": [
+                "chore"
+            ]
         },
         {
             "repo": "splor-mg/dpetl",
@@ -36564,7 +36666,7 @@
             "created_at": "16/11/2026",
             "created_at_year": 2026,
             "created_at_month": 11,
-            "updated_at": "20261118T161722",
+            "updated_at": "20261209T114052",
             "closed_at": null,
             "closed_at_year": null,
             "closed_at_month": null,
@@ -40820,6 +40922,23 @@
             "closed_at_month": 2,
             "assignee": null,
             "labels": null
+        },
+        {
+            "repo": "splor-mg/zendt",
+            "issue": 12,
+            "title": "Fix documentation",
+            "pull_request": false,
+            "created_at": "10/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261210T142158",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "documentation"
+            ]
         },
         {
             "repo": "splor-mg/zendt",
