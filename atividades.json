@@ -6830,6 +6830,40 @@
         },
         {
             "repo": "splor-mg/classificador-receita",
+            "issue": 96,
+            "title": "(ui) Exibir texto conceitual abaixo dos cartões na página inicial com link para a tabela",
+            "pull_request": false,
+            "created_at": "11/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261211T135724",
+            "closed_at": "11/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "carloshob",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/classificador-receita",
+            "issue": 95,
+            "title": "(ui) Substituir os cartões inferiores da página inicial por oito elementos de navegação",
+            "pull_request": false,
+            "created_at": "10/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261210T174415",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": null,
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/classificador-receita",
             "issue": 94,
             "title": "(admin) Exportar itens selecionados para .xlsx no lugar da remoção em massa",
             "pull_request": false,
@@ -16996,6 +17030,23 @@
             "closed_at_month": 3,
             "assignee": null,
             "labels": null
+        },
+        {
+            "repo": "splor-mg/dados-totais-armazem-siafi",
+            "issue": 124,
+            "title": "Falha na execução do workflow em 2026-12-11T02:57:20Z",
+            "pull_request": false,
+            "created_at": "11/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261211T025720",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": null,
+            "labels": [
+                "bug"
+            ]
         },
         {
             "repo": "splor-mg/dados-totais-armazem-siafi",
