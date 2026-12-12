@@ -17033,6 +17033,23 @@
         },
         {
             "repo": "splor-mg/dados-totais-armazem-siafi",
+            "issue": 125,
+            "title": "Falha na execução do workflow em 2026-12-12T02:57:02Z",
+            "pull_request": false,
+            "created_at": "12/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261212T025703",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": null,
+            "labels": [
+                "bug"
+            ]
+        },
+        {
+            "repo": "splor-mg/dados-totais-armazem-siafi",
             "issue": 124,
             "title": "Falha na execução do workflow em 2026-12-11T02:57:20Z",
             "pull_request": false,
@@ -27169,6 +27186,23 @@
             "closed_at_month": 10,
             "assignee": "LorenadeCastro",
             "labels": null
+        },
+        {
+            "repo": "splor-mg/matriz-fonte-stn-dadosmg",
+            "issue": 106,
+            "title": "Falha na execução do workflow em 2026-12-12T03:21:27Z",
+            "pull_request": false,
+            "created_at": "12/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261212T032127",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": null,
+            "labels": [
+                "bug"
+            ]
         },
         {
             "repo": "splor-mg/matriz-fonte-stn-dadosmg",
