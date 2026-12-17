@@ -5624,6 +5624,23 @@
         },
         {
             "repo": "splor-mg/checks-planejamento",
+            "issue": 70,
+            "title": "Testar uso de zendt para realização de checks",
+            "pull_request": false,
+            "created_at": "16/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261216T132025",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "chore"
+            ]
+        },
+        {
+            "repo": "splor-mg/checks-planejamento",
             "issue": 69,
             "title": "Remover bases plurianuais do `check_all`",
             "pull_request": false,
@@ -27199,10 +27216,10 @@
             "created_at": "03/12/2026",
             "created_at_year": 2026,
             "created_at_month": 12,
-            "updated_at": "20261214T171506",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261216T174511",
+            "closed_at": "16/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "LorenadeCastro",
             "labels": [
                 "documentation"
@@ -36710,7 +36727,7 @@
             "created_at": "12/11/2026",
             "created_at_year": 2026,
             "created_at_month": 11,
-            "updated_at": "20261124T175908",
+            "updated_at": "20261216T120901",
             "closed_at": null,
             "closed_at_year": null,
             "closed_at_month": null,
