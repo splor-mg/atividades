@@ -12220,6 +12220,38 @@
         },
         {
             "repo": "splor-mg/dados-orcamentarios",
+            "issue": 123,
+            "title": "Mudança de Nomes de Colunas",
+            "pull_request": false,
+            "created_at": "17/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261217T140923",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "mariaefod",
+            "labels": null
+        },
+        {
+            "repo": "splor-mg/dados-orcamentarios",
+            "issue": 122,
+            "title": "ETL workflow failed on 2026-12-17T08:35:21",
+            "pull_request": false,
+            "created_at": "17/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261217T083722",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": null,
+            "labels": [
+                "bug"
+            ]
+        },
+        {
+            "repo": "splor-mg/dados-orcamentarios",
             "issue": 121,
             "title": "ETL workflow failed on 2026-12-15T21:54:02",
             "pull_request": false,
@@ -12243,7 +12275,7 @@
             "created_at": "15/12/2026",
             "created_at_year": 2026,
             "created_at_month": 12,
-            "updated_at": "20261215T141412",
+            "updated_at": "20261217T171652",
             "closed_at": null,
             "closed_at_year": null,
             "closed_at_month": null,
@@ -30671,6 +30703,328 @@
             "closed_at_month": null,
             "assignee": null,
             "labels": null
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 20,
+            "title": "docs: cria documentacao completa do projeto",
+            "pull_request": true,
+            "created_at": "17/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261217T173813",
+            "closed_at": "17/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": null,
+            "labels": null
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 19,
+            "title": "Easypanel - Mudanças e Padrões",
+            "pull_request": false,
+            "created_at": "16/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261217T174540",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "chore"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 18,
+            "title": "Incluir seção de anotações para as regras",
+            "pull_request": false,
+            "created_at": "14/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261214T180346",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 17,
+            "title": "Correção de Sincronicidade",
+            "pull_request": false,
+            "created_at": "10/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261210T205039",
+            "closed_at": "10/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "bug"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 16,
+            "title": "Ajustes Finos",
+            "pull_request": false,
+            "created_at": "09/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261209T184345",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 15,
+            "title": "Erros na Importação de arquivos excel/json",
+            "pull_request": false,
+            "created_at": "09/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261209T174945",
+            "closed_at": "09/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "bug"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 14,
+            "title": "Instruções e Bloqueios para Edições Manuais",
+            "pull_request": false,
+            "created_at": "04/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261204T171137",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 13,
+            "title": "Exclusão da funcionalidade \"regras inativas\"",
+            "pull_request": false,
+            "created_at": "04/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261209T174920",
+            "closed_at": "09/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "bug",
+                "chore"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 12,
+            "title": "Renomeação de Equipe, Pacote e Regra",
+            "pull_request": false,
+            "created_at": "03/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261209T174857",
+            "closed_at": "09/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 11,
+            "title": "Consistência de Inputs",
+            "pull_request": false,
+            "created_at": "19/11/2026",
+            "created_at_year": 2026,
+            "created_at_month": 11,
+            "updated_at": "20261209T184328",
+            "closed_at": "09/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 10,
+            "title": "LOG: Reuniões de Projeto com DCAF",
+            "pull_request": false,
+            "created_at": "19/11/2026",
+            "created_at_year": 2026,
+            "created_at_month": 11,
+            "updated_at": "20261209T175044",
+            "closed_at": "09/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "chore"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 9,
+            "title": "Decision Nodes: Alterações em Cascata",
+            "pull_request": false,
+            "created_at": "19/11/2026",
+            "created_at_year": 2026,
+            "created_at_month": 11,
+            "updated_at": "20261209T175023",
+            "closed_at": "09/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 8,
+            "title": "Validar Estrutura das Regras Antes de Salvar",
+            "pull_request": false,
+            "created_at": "18/11/2026",
+            "created_at_year": 2026,
+            "created_at_month": 11,
+            "updated_at": "20261118T182750",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 7,
+            "title": "Alterações pós-reunião",
+            "pull_request": false,
+            "created_at": "06/11/2026",
+            "created_at_year": 2026,
+            "created_at_month": 11,
+            "updated_at": "20261209T174953",
+            "closed_at": "09/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "chore"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 6,
+            "title": "Testes de Regras no Site",
+            "pull_request": false,
+            "created_at": "06/11/2026",
+            "created_at_year": 2026,
+            "created_at_month": 11,
+            "updated_at": "20261106T133550",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 4,
+            "title": "IA --> MCP",
+            "pull_request": false,
+            "created_at": "06/11/2026",
+            "created_at_year": 2026,
+            "created_at_month": 11,
+            "updated_at": "20261106T130237",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 3,
+            "title": "Camada de Login e Cadastro",
+            "pull_request": false,
+            "created_at": "13/10/2026",
+            "created_at_year": 2026,
+            "created_at_month": 10,
+            "updated_at": "20261106T125809",
+            "closed_at": "06/11/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 11,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 2,
+            "title": "Testes: Imagem Docker",
+            "pull_request": false,
+            "created_at": "08/10/2026",
+            "created_at_year": 2026,
+            "created_at_month": 10,
+            "updated_at": "20261028T173842",
+            "closed_at": "28/10/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 10,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "chore"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
+            "issue": 1,
+            "title": "Backend: Controle de Versão",
+            "pull_request": false,
+            "created_at": "08/10/2026",
+            "created_at_year": 2026,
+            "created_at_month": 10,
+            "updated_at": "20261106T190124",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "new-feature"
+            ]
         },
         {
             "repo": "splor-mg/relatoriosOBZ",
