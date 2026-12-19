@@ -12220,18 +12220,37 @@
         },
         {
             "repo": "splor-mg/dados-orcamentarios",
+            "issue": 124,
+            "title": "ETL workflow failed on 2026-12-18T08:21:32",
+            "pull_request": false,
+            "created_at": "18/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261218T133635",
+            "closed_at": "18/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": null,
+            "labels": [
+                "bug"
+            ]
+        },
+        {
+            "repo": "splor-mg/dados-orcamentarios",
             "issue": 123,
             "title": "Mudança de Nomes de Colunas",
             "pull_request": false,
             "created_at": "17/12/2026",
             "created_at_year": 2026,
             "created_at_month": 12,
-            "updated_at": "20261217T140923",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261218T133434",
+            "closed_at": "18/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": "mariaefod",
-            "labels": null
+            "labels": [
+                "chore"
+            ]
         },
         {
             "repo": "splor-mg/dados-orcamentarios",
@@ -12241,10 +12260,10 @@
             "created_at": "17/12/2026",
             "created_at_year": 2026,
             "created_at_month": 12,
-            "updated_at": "20261217T083722",
-            "closed_at": null,
-            "closed_at_year": null,
-            "closed_at_month": null,
+            "updated_at": "20261218T133634",
+            "closed_at": "18/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
             "assignee": null,
             "labels": [
                 "bug"
@@ -17115,6 +17134,23 @@
             "closed_at_month": 3,
             "assignee": null,
             "labels": null
+        },
+        {
+            "repo": "splor-mg/dados-totais-armazem-siafi",
+            "issue": 127,
+            "title": "Falha na execução do workflow em 2026-12-18T15:59:24Z",
+            "pull_request": false,
+            "created_at": "18/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261218T155925",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": null,
+            "labels": [
+                "bug"
+            ]
         },
         {
             "repo": "splor-mg/dados-totais-armazem-siafi",
@@ -30706,6 +30742,23 @@
         },
         {
             "repo": "splor-mg/regras-orcam_app",
+            "issue": 21,
+            "title": "Aumentar tamanho da descrição de regras",
+            "pull_request": false,
+            "created_at": "18/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261218T182458",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "new-feature"
+            ]
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
             "issue": 20,
             "title": "docs: cria documentacao completa do projeto",
             "pull_request": true,
@@ -41320,6 +41373,23 @@
             "closed_at_month": 2,
             "assignee": null,
             "labels": null
+        },
+        {
+            "repo": "splor-mg/zendt",
+            "issue": 13,
+            "title": "Fix object columns",
+            "pull_request": false,
+            "created_at": "18/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261218T140852",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "bug"
+            ]
         },
         {
             "repo": "splor-mg/zendt",
