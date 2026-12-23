@@ -12220,6 +12220,21 @@
         },
         {
             "repo": "splor-mg/dados-orcamentarios",
+            "issue": 125,
+            "title": "Adiciona o datapackage `dados_obz` (Orçamento Base Zero)",
+            "pull_request": true,
+            "created_at": "22/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261222T175708",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": null,
+            "labels": null
+        },
+        {
+            "repo": "splor-mg/dados-orcamentarios",
             "issue": 124,
             "title": "ETL workflow failed on 2026-12-18T08:21:32",
             "pull_request": false,
@@ -27278,6 +27293,23 @@
         },
         {
             "repo": "splor-mg/loa-mg",
+            "issue": 4,
+            "title": "Documentar o projeto",
+            "pull_request": false,
+            "created_at": "22/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261222T191309",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "LorenadeCastro",
+            "labels": [
+                "documentation"
+            ]
+        },
+        {
+            "repo": "splor-mg/loa-mg",
             "issue": 3,
             "title": "Mapear público alvo",
             "pull_request": false,
@@ -30742,6 +30774,21 @@
         },
         {
             "repo": "splor-mg/regras-orcam_app",
+            "issue": 25,
+            "title": "Alterações de segurança",
+            "pull_request": true,
+            "created_at": "22/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261222T122007",
+            "closed_at": "22/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": null,
+            "labels": null
+        },
+        {
+            "repo": "splor-mg/regras-orcam_app",
             "issue": 24,
             "title": "feat: anotacoes nas regras e descricoes mais longas",
             "pull_request": true,
@@ -30825,7 +30872,7 @@
             "created_at": "16/12/2026",
             "created_at_year": 2026,
             "created_at_month": 12,
-            "updated_at": "20261221T181555",
+            "updated_at": "20261222T135435",
             "closed_at": null,
             "closed_at_year": null,
             "closed_at_month": null,
