@@ -30872,7 +30872,7 @@
             "created_at": "16/12/2026",
             "created_at_year": 2026,
             "created_at_month": 12,
-            "updated_at": "20261222T135435",
+            "updated_at": "20261223T181055",
             "closed_at": null,
             "closed_at_year": null,
             "closed_at_month": null,
@@ -41448,6 +41448,38 @@
             "closed_at_month": 2,
             "assignee": null,
             "labels": null
+        },
+        {
+            "repo": "splor-mg/zendt",
+            "issue": 15,
+            "title": "Feat/keepinput",
+            "pull_request": true,
+            "created_at": "23/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261223T124010",
+            "closed_at": "23/12/2026",
+            "closed_at_year": 2026,
+            "closed_at_month": 12,
+            "assignee": null,
+            "labels": null
+        },
+        {
+            "repo": "splor-mg/zendt",
+            "issue": 14,
+            "title": "Create parameter \"keep=T/F\" to keep input columns even if passthrough=False",
+            "pull_request": false,
+            "created_at": "23/12/2026",
+            "created_at_year": 2026,
+            "created_at_month": 12,
+            "updated_at": "20261223T121140",
+            "closed_at": null,
+            "closed_at_year": null,
+            "closed_at_month": null,
+            "assignee": "Laura-Dilly",
+            "labels": [
+                "new-feature"
+            ]
         },
         {
             "repo": "splor-mg/zendt",
